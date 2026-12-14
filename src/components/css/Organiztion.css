@@ -1,0 +1,65 @@
+.organiztion_main {
+  width: 100%;
+  height: auto;
+  padding: 60px 0;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.org_wrapper {
+  width: 90%;
+  max-width: 1200px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.org_text {
+  width: 100%;
+  max-width: 650px;
+  height: auto;
+}
+
+.org_text h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #011b33;
+  line-height: 1.25;
+  margin: 0 0 16px 0;
+}
+
+.org_text p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #516d8a;
+  margin: 0;
+}
+
+.org_logos {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+@media screen and (max-width: 768px) {
+  .organiztion_main {
+    padding: 40px 0;
+  }
+
+  .org_wrapper {
+    gap: 24px;
+  }
+
+  .org_text h2 {
+    font-size: 26px;
+  }
+
+  .org_text p {
+    font-size: 15px;
+  }
+}

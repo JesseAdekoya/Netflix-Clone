@@ -1,0 +1,65 @@
+.cta_main {
+  width: 100%;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 90px 0 110px 0;
+  border-top: 1px solid #f0f4f8;
+  box-sizing: border-box;
+
+  .cta_wrapper {
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+
+    .cta_text {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+
+      span {
+        font-size: 20px;
+        color: #011b33;
+      }
+
+      h2 {
+        font-size: 45px;
+        font-weight: 800;
+        color: #011b33;
+        margin: 0;
+        line-height: 1.25;
+        max-width: 600px;
+      }
+    }
+
+    .cta_button {
+      .Btn_cta {
+        background-color: #41aa5e;
+        color: #ffffff;
+        padding: 16px 28px;
+        font-size: 15px;
+        border-radius: 5px;
+        border: none;
+        cursor: pointer;
+        font-weight: 500;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 780px) {
+  .cta_main {
+    .cta_wrapper {
+      flex-direction: column;
+
+      .cta_text {
+        h2 {
+          font-size: 33px;
+        }
+      }
+    }
+  }
+}

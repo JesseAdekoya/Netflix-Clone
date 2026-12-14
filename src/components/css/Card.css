@@ -1,0 +1,125 @@
+.card {
+  width: 100%;
+  margin-bottom: 100px;
+}
+
+.card_wrapper {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.img_box {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.img_wrapper {
+  width: 80%;
+  height: 450px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+
+  video {
+    width: 100%;
+  }
+}
+
+.right_textBody {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.up_text {
+  margin-bottom: 40px;
+}
+
+.up_text .text h1 {
+  font-size: 36px;
+  color: #011b33;
+  margin-bottom: 20px;
+}
+
+.up_text .text span {
+  display: block;
+  font-size: 18px;
+  color: #556575;
+  line-height: 28px;
+  margin-bottom: 30px;
+}
+
+.list {
+  display: flex;
+  gap: 60px;
+}
+
+.list1,
+.list2 {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.list p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  color: #011b33;
+}
+
+.check_icon {
+  color: #3dbf62;
+  font-size: 16px;
+}
+
+.down_text {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.down_text h3 {
+  font-size: 26px;
+  color: #011b33;
+}
+
+.down_text span {
+  font-size: 16px;
+  color: #556575;
+  line-height: 26px;
+}
+
+.findout p {
+  font-size: 16px;
+  color: #3dbf62;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 600px) {
+  .card {
+    .card_wrapper {
+      flex-direction: column !important;
+
+      .right_textBody {
+        width: 100%;
+        .up_text {
+          h1 {
+            font-size: 20px;
+          }
+          span {
+            font-size: 15px;
+          }
+        }
+      }
+    }
+  }
+}

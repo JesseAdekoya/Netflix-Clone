@@ -1,0 +1,38 @@
+.logo_imgs {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.logo_c {
+  width: 15%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.logo_c img {
+  width: 100%;
+  max-width: 120px;
+  max-height: 40px;
+  object-fit: contain;
+}
+
+@media screen and (max-width: 768px) {
+  .logo_imgs {
+    flex-wrap: wrap;
+  }
+
+  .logo_c {
+    width: 48%;
+    height: 60px;
+  }
+
+  .logo_c img {
+    max-width: 90px;
+  }
+}

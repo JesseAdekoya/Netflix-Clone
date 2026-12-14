@@ -1,0 +1,72 @@
+.trst_main {
+  width: 100%;
+  height: max-content;
+}
+
+.trst_wrapper {
+  width: 100%;
+  height: 100vh;
+  background-color: #eaf6fc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cont_holder {
+  width: 90%;
+  height: 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  .text_hld {
+    width: 100%;
+    height: 30%;
+
+    h2 {
+      width: 40%;
+      font-size: 45px;
+      color: #011b33;
+    }
+    p {
+      font-size: 20px;
+      width: 55%;
+    }
+  }
+
+  .card_hldr {
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .trst_wrapper {
+    height: auto;
+    padding: 60px 0;
+  }
+
+  .cont_holder {
+    height: auto;
+
+    .text_hld {
+      h2 {
+        width: 100%;
+        font-size: 30px;
+      }
+      p {
+        width: 100%;
+        font-size: 16px;
+      }
+    }
+
+    .card_hldr {
+      flex-direction: column;
+      gap: 16px;
+    }
+  }
+}
